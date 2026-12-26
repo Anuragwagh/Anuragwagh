@@ -18,7 +18,7 @@ Currently obsessing over kernel-level privacy, AI-native developer tools, and la
 
 **🕶️ [Shadow](https://shadow.anuragwagh.com)** — A stealth window invisible to screen recording and screen sharing. Kernel-level privacy for people who actually need it. Big Tech doesn't care about this use case. I do.
 
-**📚 [PrepGrind](https://prepgrind.com)** — Competitive exam prep platform. 750+ users, 20 paying, 2M+ Google impressions. Built end-to-end, solo. Every line of code, every design decision, every support reply — me.
+**📚 [Prepgrind](https://prepgrind.com)** — Competitive exam prep platform. 750+ users, 20 paying, 2M+ Google impressions. Built end-to-end, solo. Every line of code, every design decision, every support reply — me.
 
 **🧠 [Hinglish MiniLM](https://huggingface.co/anuragwagh0)** — CPU-efficient language model for Hindi-English code-switching. Because 600 million people speak this way and the NLP world mostly ignores them.
 
